@@ -1,9 +1,9 @@
 import { create } from "zustand";
 
 export const useThemeStore = create((set) => ({
-  theme: localStorage.getItem("Vybz-theme") || "coffee",
+  theme: localStorage.getItem("Vybz-theme") || "forest",
   setTheme: (theme) => {
-    localStorage.setItem("Vybz-theme", forest);
+    localStorage.setItem("Vybz-theme", theme);
     set({ theme });
   },
 }));
